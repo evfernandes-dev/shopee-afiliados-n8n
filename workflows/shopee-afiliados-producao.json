@@ -142,7 +142,7 @@
                 "file": "={{ $json.imagem }}",
                 "additionalFields": {
                     "caption": "={{ $json.caption }}",
-                    "parseMode": "HTML"
+                    "parse_mode": "HTML"
                 }
             },
             "id": "24fd06f7-b572-477c-a28a-42bb27a5d57f",
@@ -177,7 +177,8 @@
                 "chatId": "SEU_CHAT_ID_AQUI",
                 "text": "={{ $json.texto }}",
                 "additionalFields": {
-                    "appendAttribution": false
+                    "appendAttribution": false,
+                    "parse_mode": "HTML"
                 }
             },
             "id": "e7d0dca5-cff9-41c4-8b2e-bcf6f5a8dd43",
