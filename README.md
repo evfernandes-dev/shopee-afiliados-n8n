@@ -1,6 +1,6 @@
 # Shopee Affiliates – n8n Automation
 
-n8n workflow that finds electronics accessory deals with the Shopee Affiliate GraphQL API and posts selected offers to Telegram every 30 minutes. Errors are sent to Telegram by a separate workflow.
+n8n workflow that finds electronics accessory deals with the Shopee Affiliate GraphQL API and posts selected offers to Telegram every 30 minutes. Errors are handled by the same workflow through its Error Trigger branch.
 
 ## Stack
 
